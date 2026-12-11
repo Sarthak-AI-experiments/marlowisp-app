@@ -167,9 +167,3 @@ Open http://localhost:5173.
    writes `VAPI_ASSISTANT_ID` to `.env`. It is safe to re-run.
 
 ---
-
-## White-labelling
-
-Ships with the placeholder brand **Acme Voice** on `example.com`.
-`python3 scripts/rebrand.py --help` swaps the names. See [BRANDING.md](BRANDING.md)
-for the logo and narration clips to replace.
